@@ -1,0 +1,38 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+.venv/
+env/
+venv/
+
+# VSCode settings
+.vscode/
+*.code-workspace
+
+# Excel / Data output
+*.xlsx
+*.xls
+*.csv
+
+# Logs & temp files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment & config files
+.env
+*.env.local
+
+# Package lock (optional, ignore if you don’t want it tracked)
+package-lock.json
